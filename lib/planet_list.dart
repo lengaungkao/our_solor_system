@@ -79,6 +79,20 @@ Saturn: The "Jewel" of the Solar System
   },
 
   {
+    "name": "Uranus",
+    "image": "assets/images/uranus.jpg",
+    "description": """
+Uranus: The "Sideways" Planet
+
+• Uranus is one of the strangest planets in the Solar System because it spins on its side.
+• Sideways Rotation: Unlike other planets, Uranus rotates almost completely sideways, as if it were rolling around the Sun like a ball.
+• Ice Giant: Uranus is called an "ice giant" because it contains icy materials like water, ammonia, and methane deep inside.
+• Blue-Green Color: Its atmosphere contains methane gas, which gives Uranus its beautiful pale blue-green color.
+• Extremely Cold: Uranus is the coldest planet in the Solar System, with temperatures dropping to around -224°C.
+"""
+  },
+
+  {
     "name": "Neptune",
     "image": "assets/images/neptune.jpg",
     "description": """
@@ -91,4 +105,20 @@ Neptune: The "Windiest" World
 """
   },
 
+  {
+    "name": "Pluto (Dwarf Planet)",
+    "image": "assets/images/pluto.jpg",
+    "description": """
+Pluto: The "Frozen Dwarf Planet"
+
+• Pluto is located in the Kuiper Belt, a region far beyond Neptune.
+• It was once considered the 9th planet, but in 2006 it was reclassified as a dwarf planet.
+• Pluto is very small — smaller than Earth's Moon.
+• It has a heart-shaped glacier called "Sputnik Planitia."
+• Pluto has a thin atmosphere that freezes and collapses as it moves away from the Sun.
+• A year on Pluto takes 248 Earth years!
+
+NOTE: Pluto is classified as a dwarf planet by the International Astronomical Union (IAU).
+"""
+  },
 ];
